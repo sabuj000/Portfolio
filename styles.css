@@ -334,3 +334,46 @@ section[id], .rec-card[id]{scroll-margin-top:90px}
   background:color-mix(in srgb,var(--muted) 45%,transparent); transition:.2s}
 .car-dot.active{background:var(--brand); width:22px; border-radius:6px}
 .car-ctrl .more{margin:0 0 0 auto}
+
+/* AI visibility flow (animated, theme-aware) */
+.flow{--on:#0a0e1a; margin:0; padding:26px 22px 20px; background:var(--card); border:1px solid var(--line);
+  border-radius:var(--radius); box-shadow:var(--shadow)}
+[data-theme="light"] .flow{--on:#ffffff}
+.flow .fl-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:0 28px}
+.flow .fl-col{display:flex; flex-direction:column; gap:10px; grid-row:2}
+.flow .fl-stage{position:relative; display:flex; align-items:center; justify-content:center; text-align:center;
+  height:56px; border-radius:12px; font-weight:700; font-size:15px; color:var(--text);
+  background:color-mix(in srgb,var(--brand) 14%,var(--card)); border:1.5px solid var(--brand)}
+.flow .fl-col ~ .fl-col .fl-stage::before{content:"\203A"; position:absolute; left:-21px; top:50%;
+  transform:translateY(-52%); color:var(--brand); font-size:22px; font-weight:700}
+.flow .fl-stage.active{background:var(--brand); color:var(--on)}
+.flow .fl-chip{display:flex; align-items:center; justify-content:center; text-align:center; min-height:38px;
+  padding:6px 10px; border-radius:10px; font-size:13.5px; color:var(--text);
+  background:color-mix(in srgb,var(--brand-2) 14%,var(--card)); border:1px solid var(--brand-2)}
+.flow .fl-dash,.flow .fl-nx{border-style:dashed; border-color:var(--muted); color:var(--muted); background:var(--bg-soft)}
+.flow .fl-loop{grid-row:1; grid-column:2 / 6; margin:0 10% 12px; height:28px; position:relative;
+  border:1.5px dashed var(--brand); border-bottom:0; border-radius:10px 10px 0 0;
+  display:flex; align-items:flex-start; justify-content:center}
+.flow .fl-loop span{margin-top:-11px; padding:0 10px; background:var(--card); color:var(--brand);
+  font-size:12.5px; font-weight:700}
+.flow .fl-loop::before{content:""; position:absolute; left:-6px; bottom:-8px; border:5px solid transparent;
+  border-top:8px solid var(--brand); border-bottom:0}
+.flow .fl-next{display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; align-items:stretch}
+.flow .fl-nx{display:flex; align-items:center; padding:6px 14px; border-radius:10px; font-weight:700;
+  font-size:13.5px; border:1.5px dashed var(--muted)}
+.flow .fl-next .fl-chip{min-width:150px}
+.flow .fl-cap{margin-top:20px; text-align:center; color:var(--muted); font-size:14.5px; min-height:1.6em}
+.flow .it{transition:opacity .35s ease, transform .35s ease}
+.flow.flow-js .it{opacity:0; transform:translateY(6px)}
+.flow.flow-js .it.on{opacity:1; transform:none}
+.flow.flow-js .fl-stage,.flow.flow-js .fl-stage.active{transition:opacity .35s ease, transform .35s ease, background .25s ease, color .25s ease}
+@media (max-width:760px){
+  .flow .fl-grid{grid-template-columns:1fr; gap:18px}
+  .flow .fl-col,.flow .fl-loop{grid-row:auto; grid-column:auto}
+  .flow .fl-col ~ .fl-col .fl-stage::before{display:none}
+  .flow .fl-loop{order:99; margin:0; height:auto; border:1.5px dashed var(--brand); border-radius:10px;
+    padding:8px 12px; justify-content:center}
+  .flow .fl-loop span{margin:0; padding:0; background:none}
+  .flow .fl-loop::before{display:none}
+}
+@media (prefers-reduced-motion:reduce){ .flow .it{transition:none} }

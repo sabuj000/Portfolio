@@ -301,3 +301,39 @@ document.querySelectorAll('.rec-filters').forEach(box=>{
     grid.querySelectorAll('.rec-card').forEach(c=>{ c.hidden = !(f==='all' || c.dataset.group===f); c.classList.add('in'); });
   }));
 });
+
+/* AI visibility flow: step-by-step reveal, starts when scrolled into view */
+(function(){
+  document.querySelectorAll('[data-flow]').forEach(function(box){
+    var items=[].slice.call(box.querySelectorAll('.it')).sort(function(a,b){return a.dataset.o-b.dataset.o});
+    var cap=box.querySelector('.fl-cap'), final=box.dataset.final||'';
+    var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches||window.matchMedia('(max-width:760px)').matches;
+    var timer=null, k=-1, running=false;
+    function show(n){
+      var capText='', active=null;
+      items.forEach(function(it,i){
+        var on=i<=n; it.classList.toggle('on',on);
+        if(on&&it.classList.contains('fl-stage')){active=it}
+        if(on&&it.dataset.cap){capText=it.dataset.cap}
+        it.classList.remove('active');
+      });
+      if(n>=items.length){capText=final; active=null}
+      var nextOn=items.some(function(it,i){return i<=n&&it.classList.contains('fl-nx')});
+      if(active&&!nextOn&&n<items.length){active.classList.add('active')}
+      cap.textContent=capText;
+    }
+    function tick(){
+      k++;
+      if(k>items.length){k=-1; show(-1); timer=setTimeout(tick,700); return}
+      show(k);
+      timer=setTimeout(tick, k>=items.length?3800:(items[k]&&items[k].classList.contains('fl-stage')?800:520));
+    }
+    function start(){ if(running||reduce)return; running=true; tick() }
+    function stop(){ running=false; clearTimeout(timer) }
+    if(reduce){ show(items.length); return }
+    box.classList.add('flow-js'); show(-1);
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?start():stop()})},{threshold:.35}).observe(box);
+    } else { start() }
+  });
+})();
