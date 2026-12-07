@@ -218,7 +218,7 @@ with me. A selection is below, and the full text of each is on the
 > "Sabuj is an outstanding individual contributor and people leader who consistently delivers exceptional results."
 > — **Debra Elias** (Apr 2024, managed me directly)
 
-> "He knows exactly how to find out what an employee's strengths are and use that as fuel to get work done by the team."
+> "…he knows exactly how to find out what an employee's strengths are and use that as fuel to get work done by the team."
 > — **John Machan** (Jun 2026, reported to me directly)
 
 > "Sabuj excels at leveraging Pendo for in-app messaging, creating seamless and engaging user guides that drive adoption and satisfaction."
