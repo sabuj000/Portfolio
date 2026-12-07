@@ -199,6 +199,33 @@ ownership. These qualities apply whether I'm leading people or leading the work 
 
 ---
 
+## 💬 Recommendations
+
+Managers, engineering leaders, product partners and teammates have written recommendations about working
+with me. A selection is below, and the full text of each is on the
+[Recommendations page](https://sabuj000.github.io/Portfolio/recommendations.html) (also on my
+[LinkedIn profile](https://in.linkedin.com/in/sabujbandopadhyay)).
+
+> "Sabuj set up the in-app guides that walked customers through what had changed and what they needed to do next. He sat with my team early to understand the migration in detail, so the guides were ready on the day of the rollout and not a week later."
+> — **Naveen P**, Senior Engineering Manager, Chargebee (Dec 2026)
+
+> "A lot of clarifying user docs, knowledge base articles, have all been contributed by Sabuj. He has been part of our API review council for more than 2 years."
+> — **Harish Bharadwaj**, Senior Director, Payments Engineering, Chargebee (Dec 2026)
+
+> "If you are building, growing, or starting a technical writing team, Sabuj can be an important part of that team."
+> — **Girish Mehta**, Director, Global Content Strategy (May 2022, managed me directly)
+
+> "Sabuj is an outstanding individual contributor and people leader who consistently delivers exceptional results."
+> — **Debra Elias** (Apr 2024, managed me directly)
+
+> "He knows exactly how to find out what an employee's strengths are and use that as fuel to get work done by the team."
+> — **John Machan** (Jun 2026, reported to me directly)
+
+> "Sabuj excels at leveraging Pendo for in-app messaging, creating seamless and engaging user guides that drive adoption and satisfaction."
+> — **Raunak Verma**, Product (Mar 2025)
+
+---
+
 ## 🏢 Professional Background
 
 **Chargebee** — 2021–Present *(grew from individual contributor to people manager)*

@@ -33,6 +33,7 @@
 - [How I work](https://sabuj000.github.io/Portfolio/approach.html): docs-as-code, strategy & governance, continuous audits, data, revenue, video, contribution, cross-functional collaboration, developer-experience perspective.
 - [Vision](https://sabuj000.github.io/Portfolio/vision.html): docs as the backbone of AI; signal-driven proactive docs; docs that prove their ROI.
 - [Leadership](https://sabuj000.github.io/Portfolio/leadership.html): hands-on leadership, data-driven decisions, coaching, growth paths, advocacy, fixing problems at the root.
+- [Recommendations](https://sabuj000.github.io/Portfolio/recommendations.html): 14 recommendations from managers, engineering leaders, product managers, a UX designer and teammates (Chargebee and earlier employers), reproduced as written on LinkedIn.
 - [Experience](https://sabuj000.github.io/Portfolio/experience.html): full career timeline, education, and featured public work.
 - [Skills](https://sabuj000.github.io/Portfolio/skills.html): tools & stack with context.
 - [Fit Check](https://sabuj000.github.io/Portfolio/fit.html): paste a job description to see a skills-match score and download an ATS-friendly resume as PDF (runs client-side).
@@ -48,6 +49,15 @@
 - Data-driven: tracks performance monthly and compares month-over-month and quarter-over-quarter to decide concrete next actions.
 - Communicates up with structured weekly updates; delegates ownership; coaches before key moments; defines team growth paths; advocates for the team; fixes the root cause when contributions get rejected.
 - Collaborates cross-functionally with Product, Go-to-Market, Marketing, Support, Engineering, Design, and Developer Experience.
+
+## What others say (selected recommendations, as written on LinkedIn)
+- Naveen P, Senior Engineering Manager, Chargebee (Dec 2026): "Sabuj set up the in-app guides that walked customers through what had changed and what they needed to do next." He says the guides for the catalog auto-migration were ready on the day of the rollout, and that an implementation guide built around a Q&A format worked really well.
+- Harish Bharadwaj, Senior Director, Payments Engineering, Chargebee (Dec 2026): "He has been part of our API review council for more than 2 years."
+- Girish Mehta, Director, Global Content Strategy (May 2022, managed him directly): "If you are building, growing, or starting a technical writing team, Sabuj can be an important part of that team."
+- Debra Elias (Apr 2024, managed him directly): "an outstanding individual contributor and people leader who consistently delivers exceptional results."
+- John Machan (Jun 2026, reported to him directly): "he knows exactly how to find out what an employee's strengths are and use that as fuel to get work done by the team."
+- Raunak Verma, Product (Mar 2025): "Sabuj excels at leveraging Pendo for in-app messaging, creating seamless and engaging user guides that drive adoption and satisfaction."
+- Full text of all 14: https://sabuj000.github.io/Portfolio/recommendations.html
 
 ## Skills & tools
 - Documentation & docs-as-code: Markdown, MDX, Git, GitHub workflows, CI/CD, OpenAPI, Postman, docs CLIs & automation.
