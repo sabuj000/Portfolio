@@ -103,12 +103,12 @@
     <p>There is no “GA4 for AI citations” yet, so I measure indirectly and run it as a loop: <strong>measure,
       diagnose, fix, review, verify</strong>. GA4 covers SEO, Splunk shows how AI search and fetch bots reach
       the docs, a dashboard on the AI answer bot’s logs shows what people ask and where answers are weak, and
-      Pendo shows what users do in the in-product assistant. Gaps become tickets. A Slack docs bot runs a
+      Pendo shows what users do in the in-product assistant. Gaps become tickets for the docs team (support tickets are also analyzed in bulk by AI agents; see <a href="impact.html">Impact</a>). A Slack docs bot runs a
       docs-agent skill I built, which fact-checks against the code before it updates or creates a page; automated
       PR review plus an SME and a writer approve it, and the dashboard then shows whether the numbers improved.
       See <a href="#source-grounded">Source-grounded accuracy &amp; AEO</a> for the fact-check step and
       <a href="#data">Data-informed documentation</a> for the tools.</p>
-    <figure class="flow" data-flow data-final="Measure, diagnose, fix, review, verify, repeat" aria-label="Flow: measure, diagnose, fix, review, verify, then repeat if the numbers do not improve. Proposed next steps: ticket trigger and Docs MCP usage logs.">
+    <figure class="flow" data-flow data-final="Measure, diagnose, fix, review, verify, repeat" aria-label="Flow: measure, diagnose, fix, review, verify, then repeat if the numbers do not improve. Proposed next steps: real-time ticket trigger and Docs MCP usage logs.">
       <div class="fl-grid">
         <div class="fl-loop it" data-o="18"><span>Not improving? Triage again</span></div>
         <div class="fl-col">
@@ -141,8 +141,8 @@
         </div>
       </div>
       <div class="fl-next">
-        <div class="fl-nx it" data-o="19" data-cap="Next, proposed: trigger the bot from support tickets and track Docs MCP usage">Next, proposed</div>
-        <div class="fl-chip fl-dash it" data-o="20">Ticket trigger</div>
+        <div class="fl-nx it" data-o="19" data-cap="Next, proposed: trigger the bot on each new ticket, route retrieval issues to the AI team, and track Docs MCP usage">Next, proposed</div>
+        <div class="fl-chip fl-dash it" data-o="20">Real-time ticket trigger</div>
         <div class="fl-chip fl-dash it" data-o="21">Docs MCP usage logs</div>
       </div>
       <figcaption class="fl-cap" aria-live="polite"></figcaption>

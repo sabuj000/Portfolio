@@ -118,8 +118,8 @@ here’s the *approach* behind them.
 - **AI-visibility loop** — there is no “GA4 for AI citations” yet, so I measure indirectly (GA4, Splunk bot traffic,
   AI answer bot query logs in Superset, Pendo) and close the loop: gaps become tickets, a Slack docs bot runs a
   docs-agent skill I built (fact-checks against code, then updates or creates the doc), automated PR review plus an
-  SME and a writer approve it, and the dashboard confirms the numbers improved. Proposed next: trigger it from support
-  tickets and track Docs MCP usage. See [How I work](https://sabuj000.github.io/Portfolio/approach.html#ai-visibility).
+  SME and a writer approve it, and the dashboard confirms the numbers improved. Proposed next: trigger it in real time on
+  each new support ticket (bulk ticket analysis already runs), route retrieval issues to the AI team, and track Docs MCP usage. See [How I work](https://sabuj000.github.io/Portfolio/approach.html#ai-visibility).
 - **Adoption & revenue** — in-app banners that move users from docs into demos and sign-ups, and
   analytics connected to the CRM so documentation ties to measurable sales pipeline.
 - **Visual & video** — diagrams (Mermaid) and design collaboration (Figma), plus a sustained video
