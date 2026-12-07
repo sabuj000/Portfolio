@@ -30,7 +30,7 @@
 ## Detailed pages
 - [Impact](https://sabuj000.github.io/Portfolio/impact.html): outcomes as problem → build → ROI, and the AI documentation loop — each outcome links to the supporting artifact on the Work page as proof.
 - [Work &amp; Artifacts](https://sabuj000.github.io/Portfolio/work.html): real published documentation he and his team ship at Chargebee, plus video walkthroughs.
-- [How I work](https://sabuj000.github.io/Portfolio/approach.html): docs-as-code, strategy & governance, continuous audits, data, revenue, video, contribution, cross-functional collaboration, developer-experience perspective.
+- [How I work](https://sabuj000.github.io/Portfolio/approach.html): docs-as-code, strategy & governance, continuous audits, source-grounded accuracy & AEO, AI-visibility loop (measure, diagnose, fix, review, verify), data, revenue, video, contribution, cross-functional collaboration, developer-experience perspective.
 - [Vision](https://sabuj000.github.io/Portfolio/vision.html): docs as the backbone of AI; signal-driven proactive docs; docs that prove their ROI.
 - [Leadership](https://sabuj000.github.io/Portfolio/leadership.html): hands-on leadership, data-driven decisions, coaching, growth paths, advocacy, fixing problems at the root.
 - [Recommendations](https://sabuj000.github.io/Portfolio/recommendations.html): 14 recommendations from managers, engineering leaders, product managers, a UX designer and teammates (Chargebee and earlier employers), reproduced as written on LinkedIn.

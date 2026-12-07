@@ -99,6 +99,56 @@
       note in a channel; a bot running on the docs and feature repos checks the claim against code and docs,
       opens a PR, and the team + SME review before it merges to production.</p>
 
+    <h3 id="ai-visibility">Making docs visible to AI, and proving it</h3>
+    <p>There is no “GA4 for AI citations” yet, so I measure indirectly and run it as a loop: <strong>measure,
+      diagnose, fix, review, verify</strong>. GA4 covers SEO, Splunk shows how AI search and fetch bots reach
+      the docs, a dashboard on the AI answer bot’s logs shows what people ask and where answers are weak, and
+      Pendo shows what users do in the in-product assistant. Gaps become tickets. A Slack docs bot runs a
+      docs-agent skill I built, which fact-checks against the code before it updates or creates a page; automated
+      PR review plus an SME and a writer approve it, and the dashboard then shows whether the numbers improved.
+      See <a href="#source-grounded">Source-grounded accuracy &amp; AEO</a> for the fact-check step and
+      <a href="#data">Data-informed documentation</a> for the tools.</p>
+    <figure class="flow" data-flow data-final="Measure, diagnose, fix, review, verify, repeat" aria-label="Flow: measure, diagnose, fix, review, verify, then repeat if the numbers do not improve. Proposed next steps: ticket trigger and Docs MCP usage logs.">
+      <div class="fl-grid">
+        <div class="fl-loop it" data-o="18"><span>Not improving? Triage again</span></div>
+        <div class="fl-col">
+          <div class="fl-stage it" data-o="0" data-cap="Measure: GA4 for SEO, Splunk for AI bot traffic, Superset for bot queries, Pendo for user events">Measure</div>
+          <div class="fl-chip it" data-o="1">GA4</div>
+          <div class="fl-chip it" data-o="2">Splunk</div>
+          <div class="fl-chip it" data-o="3">Superset</div>
+          <div class="fl-chip it" data-o="4">Pendo</div>
+        </div>
+        <div class="fl-col">
+          <div class="fl-stage it" data-o="5" data-cap="Diagnose: a gap is found, then the docs team decides: findable issue or missing doc">Diagnose</div>
+          <div class="fl-chip it" data-o="6">Gap found</div>
+          <div class="fl-chip it" data-o="7">Triage</div>
+        </div>
+        <div class="fl-col">
+          <div class="fl-stage it" data-o="8" data-cap="Fix: a Slack docs bot runs the docs-agent skill, which fact-checks against the code">Fix</div>
+          <div class="fl-chip it" data-o="9">Slack docs bot</div>
+          <div class="fl-chip it" data-o="10">docs-agent</div>
+          <div class="fl-chip it" data-o="11">fact-check</div>
+        </div>
+        <div class="fl-col">
+          <div class="fl-stage it" data-o="12" data-cap="Review: CodeRabbit checks the PR, then an SME and a writer approve">Review</div>
+          <div class="fl-chip it" data-o="13">CodeRabbit</div>
+          <div class="fl-chip it" data-o="14">SME and writer</div>
+        </div>
+        <div class="fl-col">
+          <div class="fl-stage it" data-o="15" data-cap="Verify: back to Superset. Better numbers? If not, triage again">Verify</div>
+          <div class="fl-chip it" data-o="16">Superset</div>
+          <div class="fl-chip it" data-o="17">Better numbers?</div>
+        </div>
+      </div>
+      <div class="fl-next">
+        <div class="fl-nx it" data-o="19" data-cap="Next, proposed: trigger the bot from support tickets and track Docs MCP usage">Next, proposed</div>
+        <div class="fl-chip fl-dash it" data-o="20">Ticket trigger</div>
+        <div class="fl-chip fl-dash it" data-o="21">Docs MCP usage logs</div>
+      </div>
+      <figcaption class="fl-cap" aria-live="polite"></figcaption>
+    </figure>
+    <p class="muted-note" style="font-size:13.5px">Dashed items are proposed next steps, not built yet.</p>
+
     <h3 id="data">Data-informed documentation</h3>
     <p>I use data to validate assumptions, understand how docs are actually used, and feed insights back into the roadmap.</p>
     <ul>
