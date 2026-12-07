@@ -84,6 +84,8 @@ const SEARCH_INDEX=[
    k:"cross functional collaboration product gtm go to market marketing support engineering design developer experience stakeholders partner teams leadership"},
   {t:"Continuous content audits", p:"approach.html", s:"Review older docs for accuracy so people, LLMs, and MCP-based AI tools stay precise during onboarding.",
    k:"audit audits review historical legacy accuracy freshness correctness llm mcp agents onboarding precision trust quality"},
+  {t:"Recommendations — what colleagues say", p:"recommendations.html", s:"Recommendations from managers, engineering leaders, product managers, a UX designer and teammates.",
+   k:"recommendations testimonials references endorsements what people say colleagues managers feedback praise reviews worked with naveen harish girish debra john machan gopi raunak shantanu umer ankur sai devashish sayantan aantan"},
   {t:"Career & experience", p:"experience.html", s:"From technical writer to documentation leader across Chargebee, Capillary, Netradyne and more.",
    k:"experience career history timeline jobs roles chargebee capillary netradyne alternative minds freebalance work background years progression"},
   {t:"Education", p:"experience.html", s:"MCA and BCA in Information Technology, West Bengal University of Technology.",
@@ -260,3 +262,42 @@ document.addEventListener('keydown',e=>{ if(e.key==='Escape') document.querySele
 if(window.lucide && typeof window.lucide.createIcons==='function'){
   try{ window.lucide.createIcons(); }catch(e){}
 }
+
+// recommendations carousel (scroll-snap track + prev/next + dots; no auto-rotate)
+document.querySelectorAll('[data-carousel]').forEach(car=>{
+  const track=car.querySelector('.car-track'), prev=car.querySelector('[data-car-prev]'),
+        next=car.querySelector('[data-car-next]'), dotsBox=car.querySelector('.car-dots');
+  if(!track) return;
+  const cards=[...track.children];
+  const reduce=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const behavior=reduce?'auto':'smooth';
+  const step=()=>{ const c=cards[0]; if(!c) return track.clientWidth;
+    const gap=parseFloat(getComputedStyle(track).columnGap||getComputedStyle(track).gap)||0;
+    return c.getBoundingClientRect().width+gap; };
+  const goTo=i=>{ i=Math.max(0,Math.min(cards.length-1,i)); track.scrollTo({left:cards[i].offsetLeft-cards[0].offsetLeft, behavior}); };
+  const current=()=>{ const s=step(); return s? Math.round(track.scrollLeft/s):0; };
+  const dots=cards.map((_,i)=>{ const d=document.createElement('button'); d.type='button'; d.className='car-dot';
+    d.setAttribute('aria-label','Go to recommendation '+(i+1)); d.addEventListener('click',()=>goTo(i));
+    if(dotsBox) dotsBox.appendChild(d); return d; });
+  const update=()=>{ const i=current(); dots.forEach((d,k)=>d.classList.toggle('active',k===i));
+    const atEnd=track.scrollLeft+track.clientWidth>=track.scrollWidth-2;
+    if(prev) prev.disabled=track.scrollLeft<=2; if(next) next.disabled=atEnd; };
+  if(prev) prev.addEventListener('click',()=>goTo(current()-1));
+  if(next) next.addEventListener('click',()=>goTo(current()+1));
+  track.addEventListener('scroll',()=>window.requestAnimationFrame(update),{passive:true});
+  track.addEventListener('keydown',e=>{
+    if(e.key==='ArrowRight'){ e.preventDefault(); goTo(current()+1); }
+    if(e.key==='ArrowLeft'){ e.preventDefault(); goTo(current()-1); }
+  });
+  window.addEventListener('resize',update); update();
+});
+
+// recommendations page filter
+document.querySelectorAll('.rec-filters').forEach(box=>{
+  const grid=document.getElementById('recGrid'); if(!grid) return;
+  box.querySelectorAll('.rec-filter').forEach(b=>b.addEventListener('click',()=>{
+    const f=b.dataset.filter;
+    box.querySelectorAll('.rec-filter').forEach(x=>{ const on=x===b; x.classList.toggle('active',on); x.setAttribute('aria-pressed',on?'true':'false'); });
+    grid.querySelectorAll('.rec-card').forEach(c=>{ c.hidden = !(f==='all' || c.dataset.group===f); c.classList.add('in'); });
+  }));
+});
