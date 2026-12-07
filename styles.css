@@ -1,20 +1,22 @@
 :root{
-  --bg:#0a0e1a; --bg-soft:#0e1322; --card:#121829; --card-2:#161d31;
-  --line:#222a41; --text:#eef1f8; --muted:#94a1bd;
-  --brand:#6c8cff; --brand-2:#42d6c3; --accent:#ffb86b;
+  --bg:#15131f; --bg-soft:#1b1829; --card:#1f1c2f; --card-2:#272339;
+  --line:#35314c; --text:#f2eefb; --muted:#aaa5c4;
+  --brand:#a79dff; --brand-2:#ffbf3f; --accent:#ffbf3f; --on-brand:#15131f;
   --shadow:0 1px 2px rgba(0,0,0,.28), 0 10px 30px -22px rgba(0,0,0,.65);
-  --radius:14px; --maxw:1080px;
+  --radius:10px; --maxw:1080px;
+  --font-display:'Bricolage Grotesque','Instrument Sans',sans-serif;
 }
 [data-theme="light"]{
-  --bg:#fbfcfe; --bg-soft:#f3f5fa; --card:#ffffff; --card-2:#f7f9fd; --line:#e6eaf2;
-  --text:#141a2b; --muted:#5b6b8c; --brand:#3d5afe; --brand-2:#0bb3a0;
-  --accent:#e8821b; --shadow:0 1px 2px rgba(40,60,120,.06), 0 12px 32px -24px rgba(40,60,120,.28);
+  --bg:#f5f6fa; --bg-soft:#eceef6; --card:#ffffff; --card-2:#f8f8fd; --line:#d9dcea;
+  --text:#171a2e; --muted:#555a75; --brand:#4535e8; --brand-2:#a85d00;
+  --accent:#a85d00; --on-brand:#ffffff;
+  --shadow:0 1px 2px rgba(40,50,120,.06), 0 12px 32px -24px rgba(40,50,120,.28);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
   margin:0; background:var(--bg); color:var(--text);
-  font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  font-family:'Instrument Sans','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
   line-height:1.65; -webkit-font-smoothing:antialiased;
 }
 a{color:var(--brand); text-decoration:none}
@@ -377,3 +379,162 @@ section[id], .rec-card[id]{scroll-margin-top:90px}
   .flow .fl-loop::before{display:none}
 }
 @media (prefers-reduced-motion:reduce){ .flow .it{transition:none} }
+
+/* ==========================================================================
+   DESIGN REFRESH — typography, rhythm and section character.
+   Override layer only: no markup, IDs, classes or JS hooks were changed.
+   To roll back: delete from this comment to the end of the file.
+   ========================================================================== */
+::selection{background:var(--brand); color:var(--on-brand)}
+a:focus-visible, button:focus-visible, .btn:focus-visible{outline:2px solid var(--brand); outline-offset:3px; border-radius:6px}
+
+/* Type: one display face for headings and numbers, one text face for reading */
+h1,h2,h3,.serif,.brand,.metric .num,.card .stat,.tl-role,.detail-block h3,.prose h3{
+  font-family:var(--font-display); font-variation-settings:"wdth" 88}
+.serif{font-weight:700}
+h2.serif, .sec-head h2{letter-spacing:-.025em; line-height:1.08; font-weight:700}
+.card h3{font-weight:650; letter-spacing:-.01em; line-height:1.25}
+.brand{font-weight:700; font-size:19px; letter-spacing:-.02em}
+.brand span{color:var(--brand-2)}
+
+/* Flat surfaces: structure comes from rules and spacing, not shadows */
+.card,.metric,.detail-block,.rec-card,.video-card,.flow{box-shadow:none}
+.card:hover{background:var(--card)}
+.btn.primary{background:var(--brand); color:var(--on-brand)}
+.btn.primary:hover{background:color-mix(in srgb,var(--brand) 86%, var(--text))}
+.btn,.toggle,.chip{border-radius:8px}
+.pill{border-radius:999px}
+.rec-filter.active{color:var(--on-brand)}
+
+/* Labels: sentence case, no tracked caps */
+.kicker{display:flex; align-items:center; gap:12px; font-family:var(--font-display); text-transform:none;
+  letter-spacing:0; font-size:15px; font-weight:600; color:var(--brand-2)}
+.kicker::before{content:""; width:28px; height:2px; background:currentColor; flex:none}
+.card .line b{text-transform:none; letter-spacing:0; font-size:13px; font-family:var(--font-display);
+  color:var(--brand-2); min-width:62px}
+.detail-block .tag{text-transform:none; letter-spacing:0; font-size:13px; font-family:var(--font-display)}
+.detail-block .kv b,.detail-block .proof b{text-transform:none; letter-spacing:0; font-size:13px; color:var(--brand-2)}
+.card .roi b{color:var(--brand-2)}
+
+/* Hero: the name is the memorable element */
+header.hero{padding:104px 0 72px}
+header.hero::before{content:""; position:absolute; inset:0; pointer-events:none; z-index:0; opacity:.55;
+  background-image:radial-gradient(color-mix(in srgb,var(--text) 16%,transparent) 1px, transparent 1.4px);
+  background-size:26px 26px;
+  -webkit-mask-image:linear-gradient(to bottom,#000 0%,transparent 78%);
+  mask-image:linear-gradient(to bottom,#000 0%,transparent 78%)}
+h1.name{font-size:clamp(44px,9vw,104px); line-height:.96; letter-spacing:-.04em; font-weight:800;
+  font-variation-settings:"wdth" 80; margin:.15em 0 .22em}
+.role{font-family:var(--font-display); color:var(--text); font-weight:600; max-width:46ch;
+  font-size:clamp(18px,2.4vw,24px); line-height:1.3; padding-left:16px; border-left:3px solid var(--brand-2)}
+.tagline{max-width:62ch; font-size:17px; line-height:1.7}
+.eyebrow{font-size:14px; color:var(--text)}
+
+/* Metrics: bare figures separated by rules, not five boxes */
+.metrics{gap:0; margin-top:56px; border-top:1px solid var(--line)}
+.metric{background:none; border:0; border-radius:0; text-align:left; padding:22px 18px 4px 0}
+.metric + .metric{border-left:1px solid var(--line); padding-left:20px}
+.metric .num{font-size:clamp(34px,4.6vw,54px); font-weight:700; letter-spacing:-.03em; line-height:1; color:var(--text)}
+.metric .lbl{font-size:13.5px; margin-top:10px; max-width:20ch}
+@media(max-width:860px){
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .metric + .metric{border-left:0; padding-left:0}
+  .metric:nth-child(even){border-left:1px solid var(--line); padding-left:18px}
+}
+
+/* Sections: heading and intro sit side by side on wide screens */
+section{padding:72px 0}
+@media(min-width:861px){
+  .sec-head{display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); column-gap:56px; align-items:end}
+  .sec-head > .kicker{grid-column:1 / -1}
+  .sec-head > h2{grid-column:1; margin-top:12px}
+  .sec-head > p{grid-column:2; margin:0 0 4px}
+  .sec-head > .proves{grid-column:1 / -1}
+}
+.sec-head{margin-bottom:38px}
+
+/* Impact: seven cards laid out as 2+1 / 1+1+1 / 1+2 so the grid varies and still fills every row */
+@media(min-width:861px){
+  #impact .g-3 > .card:nth-child(1), #impact .g-3 > .card:nth-child(7){grid-column:span 2}
+}
+#impact .card{border-top:3px solid var(--brand); border-radius:0 0 var(--radius) var(--radius)}
+#impact .card:hover{border-top-color:var(--brand-2)}
+
+/* How I work: an open ruled list, no boxes */
+#work-approach .card{background:none; border:0; border-top:2px solid var(--text); border-radius:0; padding:18px 4px 6px 0}
+#work-approach .card:hover{background:none; border-top-color:var(--brand)}
+#work-approach .card .ico:has(svg){background:none; border:0; width:auto; height:auto; justify-content:flex-start; margin-bottom:10px}
+
+/* Vision: soft tinted panels with larger radius */
+#vision .card{background:color-mix(in srgb,var(--brand) 9%,var(--card)); border-color:color-mix(in srgb,var(--brand) 22%,var(--line)); border-radius:20px; padding:26px}
+#vision .card:hover{background:color-mix(in srgb,var(--brand) 14%,var(--card))}
+
+/* Leadership: ruled on the left like a margin note */
+#leadership .card{border-radius:0 var(--radius) var(--radius) 0; border-left:4px solid var(--brand-2)}
+
+/* Timeline and skills */
+.timeline::before{background:var(--brand-2); width:2px}
+.tl-item::before{border-color:var(--brand-2)}
+.tl-item.cur::before{background:var(--brand-2); box-shadow:0 0 0 5px color-mix(in srgb,var(--brand-2) 25%,transparent)}
+.tl-meta{color:var(--brand-2)}
+.skillcard{border-radius:var(--radius); border-top:3px solid var(--text)}
+.chip{background:transparent}
+
+/* Contact: the closing beat is inverted */
+.contact{background:var(--text); border:0; border-radius:28px; padding:64px 44px; text-align:left;
+  display:flex; flex-direction:column; align-items:flex-start}
+.contact h2{color:var(--bg); font-size:clamp(30px,5vw,52px); letter-spacing:-.03em; line-height:1.05; max-width:18ch; margin:0 0 14px}
+.contact p{color:color-mix(in srgb,var(--bg) 78%,var(--text)); margin:0 0 26px; max-width:52ch}
+.contact .cta-row{justify-content:flex-start !important}
+.contact .btn.primary{background:var(--bg); color:var(--text)}
+.contact .btn.ghost{background:transparent; color:var(--bg); border-color:color-mix(in srgb,var(--bg) 35%,transparent)}
+.contact .btn.ghost:hover{border-color:var(--bg); color:var(--bg)}
+@media(max-width:600px){ .contact{padding:40px 24px} }
+
+/* Detail pages */
+.detail-hero h1{font-size:clamp(34px,6vw,60px); letter-spacing:-.035em; line-height:1.02; font-weight:700}
+.detail-block{border-radius:var(--radius); border-left:4px solid var(--brand)}
+.search-modal,.dropdown{box-shadow:var(--shadow)}
+
+/* ==========================================================================
+   SECOND PASS — fewer labels, one orchestrated motion moment.
+   Roll back by deleting from this comment to the end of the file.
+   ========================================================================== */
+/* Home page: the heading already names the section, so the label above it goes.
+   Detail pages keep their single page label. */
+body:has(header.hero) .sec-head > .kicker{display:none}
+body:has(header.hero) .sec-head > h2{margin-top:0}
+
+/* Motion: drop the slide-up on every section; the page-load sequence below is the one moment. */
+.reveal{opacity:1; transform:none; transition:none}
+@keyframes rise{from{opacity:0; transform:translateY(14px)} to{opacity:1; transform:none}}
+@media (prefers-reduced-motion:no-preference){
+  header.hero .eyebrow,
+  header.hero h1.name,
+  header.hero .role,
+  header.hero .tagline,
+  header.hero .pills,
+  header.hero .cta-row,
+  header.hero .metrics{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+  header.hero h1.name{animation-delay:.08s}
+  header.hero .role{animation-delay:.22s}
+  header.hero .tagline{animation-delay:.32s}
+  header.hero .pills{animation-delay:.4s}
+  header.hero .cta-row{animation-delay:.46s}
+  header.hero .metrics{animation-delay:.58s}
+}
+
+/* ==========================================================================
+   FONT FIX — the condensed width axis plus heavy weight and tight tracking made
+   letters collide. Normal width, medium-bold weight and gentle tracking instead.
+   Roll back by deleting from this comment to the end of the file.
+   ========================================================================== */
+h1,h2,h3,.serif,.brand,.metric .num,.card .stat,.tl-role,.detail-block h3,.prose h3,.kicker,.role,.card .line b,.detail-block .tag{
+  font-variation-settings:"wdth" 100}
+h1.name{font-weight:600; font-variation-settings:"wdth" 100; letter-spacing:-.015em; font-size:clamp(40px,8vw,88px); line-height:1}
+h2.serif, .sec-head h2{font-weight:650; letter-spacing:-.015em; line-height:1.12}
+.serif{font-weight:650}
+.metric .num{font-weight:650; letter-spacing:-.02em}
+.detail-hero h1{font-weight:650; letter-spacing:-.02em; line-height:1.06}
+.contact h2{font-weight:650; letter-spacing:-.02em; line-height:1.08}
+.brand{letter-spacing:-.01em}
