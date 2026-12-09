@@ -538,3 +538,14 @@ h2.serif, .sec-head h2{font-weight:650; letter-spacing:-.015em; line-height:1.12
 .detail-hero h1{font-weight:650; letter-spacing:-.02em; line-height:1.06}
 .contact h2{font-weight:650; letter-spacing:-.02em; line-height:1.08}
 .brand{letter-spacing:-.01em}
+
+/* ==========================================================================
+   IMPACT LEAD CARD — larger type so the double-width first card fills its space.
+   Roll back by deleting from this comment to the end of the file.
+   ========================================================================== */
+@media(min-width:861px){
+  #impact .g-3 > .card:nth-child(1){padding-right:48px}
+  #impact .g-3 > .card:nth-child(1) h3{font-size:27px; line-height:1.18; margin-bottom:16px}
+  #impact .g-3 > .card:nth-child(1) .line{font-size:17.5px; line-height:1.6; margin-top:14px}
+  #impact .g-3 > .card:nth-child(1) .line b{font-size:.9em; min-width:5em}
+}
