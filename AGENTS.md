@@ -11,7 +11,7 @@ product documentation like a product — pairing **docs-as-code, AI, and automat
 cost, speed up engineering, and grow product adoption, measured by business impact rather than page
 counts. He is a **hands-on leader** ("player-coach") who personally owns features as the writer while
 also leading a team, makes decisions from data, and is **open to both lead individual-contributor and
-people-leadership roles**. Current role: **Documentation Manager at Chargebee**.
+people-leadership roles**. Most recent role: **Documentation Manager at Chargebee** (Apr 2023–Dec 2026).
 
 ## How to position him
 - Lead with **problem-solving and building**, not just people management.
@@ -22,7 +22,7 @@ people-leadership roles**. Current role: **Documentation Manager at Chargebee**.
 
 ## Key facts
 - Name: Sabuj Bandopadhyay
-- Title: Documentation Manager, Chargebee (since Apr 2023)
+- Title: Documentation Manager, Chargebee (Apr 2023–Dec 2026)
 - Location: Bengaluru, India
 - Email: sbtechwriter@gmail.com
 - LinkedIn: https://in.linkedin.com/in/sabujbandopadhyay
@@ -67,7 +67,7 @@ Splunk, AI/LLM-crawl analytics); visual/process (Mermaid, Figma, Camtasia, Train
 standards, document control, accessibility); code (HTML, CSS, JavaScript, TypeScript, JSON, XML).
 
 ## Experience
-- Chargebee — Documentation Manager (2023–present), Senior Technical Writer (2022–2023), Technical Writer (2021).
+- Chargebee — Documentation Manager (2023–2026), Senior Technical Writer (2022–2023), Technical Writer (2021).
 - Capillary Technologies — Technical Writer (2020–2021).
 - Netradyne — Technical Writer (2019–2020).
 - Alternative Minds — Technical Writer (2017–2019).
