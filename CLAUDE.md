@@ -32,3 +32,12 @@ Also update when relevant:
 - Metrics have a single home (**Impact Highlights**); other sections describe approach and link to it.
 - Shared styling is in `styles.css`; shared behavior (theme, nav, search, reveal, counters) in `script.js`.
 - The `.claude/skills/ats-resume/` skill generates JD-tailored ATS resumes from the canonical profile.
+
+## Publishing and Markdown copies
+
+- `.github/workflows/pages.yml` publishes the site on every merge to `main` (repo Settings → Pages →
+  Source must be **GitHub Actions**).
+- `scripts/build_site.py` builds `_site/`: it creates `<page>.html.md` for each content page, links it
+  from the page head, and appends the list to the published `llms.txt`. **Never write or commit these
+  Markdown copies or that list by hand.** `fit.html` and `arena-api.html` are excluded.
+- To check locally: `pip install -r scripts/requirements.txt && python scripts/build_site.py`.
