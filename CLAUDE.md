@@ -38,6 +38,6 @@ Also update when relevant:
 - `.github/workflows/pages.yml` publishes the site on every merge to `main` (repo Settings → Pages →
   Source must be **GitHub Actions**).
 - `scripts/build_site.py` builds `_site/`: it creates `<page>.html.md` for each content page, links it
-  from the page head, and appends the list to the published `llms.txt`. **Never write or commit these
+  from the page head and footer, and appends the list to the published `llms.txt`. **Never write or commit these
   Markdown copies or that list by hand.** `fit.html` and `arena-api.html` are excluded.
 - To check locally: `pip install -r scripts/requirements.txt && python scripts/build_site.py`.
