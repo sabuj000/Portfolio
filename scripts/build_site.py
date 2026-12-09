@@ -2,7 +2,7 @@
 """Build the published site into _site/, with a Markdown copy of each content page.
 
 Run by .github/workflows/pages.yml on every merge to main. Nothing it generates is committed.
-Each page.html gets a page.html.md next to it, a <link rel="alternate"> pointing to that file,
+Each page.html gets a page.html.md next to it, a <link rel="alternate"> and a footer link pointing to that file,
 and an entry in the published llms.txt. New .html pages are picked up automatically.
 """
 import re
@@ -135,7 +135,14 @@ def main():
         (OUT / f"{name}.md").write_text(md, encoding="utf-8")
         entries.append(f"- [{title}]({BASE}{name}.md)")
         link = f'<link rel="alternate" type="text/markdown" href="{name}.md">\n'
-        (OUT / name).write_text(html.replace("</head>", link + "</head>", 1), encoding="utf-8")
+        page = html.replace("</head>", link + "</head>", 1)
+        # Visible footer link, so people can find the Markdown copy too.
+        page, found = re.subn(r"\s*</div>\s*</footer>",
+                              lambda m: f' · <a href="{name}.md">View this page as Markdown</a>' + m.group(0),
+                              page, count=1)
+        if not found:
+            sys.exit(f"{name}: no footer found for the Markdown link")
+        (OUT / name).write_text(page, encoding="utf-8")
 
     llms = (ROOT / "llms.txt").read_text(encoding="utf-8").rstrip()
     llms += "\n\n## Markdown versions of the pages\n" + "\n".join(entries) + "\n"
