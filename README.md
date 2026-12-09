@@ -233,9 +233,9 @@ with me. A selection is below, and the full text of each is on the
 
 ## 🏢 Professional Background
 
-**Chargebee** — 2021–Present *(grew from individual contributor to people manager)*
-- **Documentation Manager** (Apr 2023 – Present) — own documentation strategy, docs-as-code,
-  API & SDK docs, and AI-assisted documentation and tooling; lead and grow the docs team.
+**Chargebee** — 2021–2026 *(grew from individual contributor to people manager)*
+- **Documentation Manager** (Apr 2023 – Dec 2026) — owned documentation strategy, docs-as-code,
+  API & SDK docs, and AI-assisted documentation and tooling; led and grew the docs team.
 - **Senior Technical Writer** (Jan 2022 – Apr 2023) — led the team, delegated ownership, and
   reviewed performance, with data-driven decision making.
 - **Technical Writer** (Aug 2021 – Dec 2021) — API documentation and OpenAPI implementation for

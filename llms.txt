@@ -5,8 +5,8 @@
 > product documentation like a product — pairing docs-as-code, AI, and automation to lower support
 > cost, speed up engineering, and grow product adoption. He is a hands-on leader (a "player-coach")
 > who personally owns features as the writer while also leading a team, makes decisions from data,
-> and is open to both lead individual-contributor and people-leadership roles. Current role:
-> Documentation Manager at Chargebee.
+> and is open to both lead individual-contributor and people-leadership roles. Most recent role:
+> Documentation Manager at Chargebee (Apr 2023–Dec 2026).
 
 ## About
 - Name: Sabuj Bandopadhyay
@@ -67,7 +67,7 @@
 - Code & markup: HTML, CSS, JavaScript (ES6+), TypeScript (working), JSON, XML.
 
 ## Experience
-- Chargebee — Documentation Manager (Apr 2023–present); Senior Technical Writer (Jan 2022–Apr 2023); Technical Writer (Aug 2021–Dec 2021).
+- Chargebee — Documentation Manager (Apr 2023–Dec 2026); Senior Technical Writer (Jan 2022–Apr 2023); Technical Writer (Aug 2021–Dec 2021).
 - Capillary Technologies — Technical Writer (Aug 2020–Aug 2021).
 - Netradyne — Technical Writer (Apr 2019–Jul 2020).
 - Alternative Minds — Technical Writer (May 2017–Apr 2019).

@@ -75,7 +75,7 @@ in chat and the Match Summary.
 ```
 Sabuj Bandopadhyay
 <Target Title matching the JD>
-Bengaluru, India | sbtechwriter@gmail.com | linkedin.com/in/sabujbandopadhyay | sabuj000.github.io/Portfolio
+Bengaluru, India | sbtechwriter@gmail.com | linkedin.com/in/sabujbandopadhyay | sabuj000.github.io/Portfolio | Available to join immediately
 
 PROFESSIONAL SUMMARY
 <3–4 lines tailored to the JD: who he is, years, the 2–3 most relevant strengths and a headline metric,
@@ -86,7 +86,7 @@ CORE SKILLS
 profile skills: docs-as-code, API/SDK documentation, AI/automation, analytics, etc.>
 
 PROFESSIONAL EXPERIENCE
-Documentation Manager | Chargebee | Bengaluru, India (Remote) | Apr 2023 – Present
+Documentation Manager | Chargebee | Bengaluru, India (Remote) | Apr 2023 – Dec 2026
 - <Most JD-relevant achievement, quantified>
 - <Next…>
 Senior Technical Writer | Chargebee | Jan 2022 – Apr 2023
@@ -151,7 +151,7 @@ visual/process (Mermaid, Figma, Camtasia, Trainn, SnagIt, ISO standards, documen
 code (HTML, CSS, JavaScript ES6+, TypeScript working knowledge, JSON, XML).
 
 **Experience:**
-- Chargebee — Documentation Manager (Apr 2023–present), Senior Technical Writer (Jan 2022–Apr 2023), Technical Writer (Aug 2021–Dec 2021).
+- Chargebee — Documentation Manager (Apr 2023–Dec 2026), Senior Technical Writer (Jan 2022–Apr 2023), Technical Writer (Aug 2021–Dec 2021).
 - Capillary Technologies — Technical Writer (Aug 2020–Aug 2021): user & API docs, OpenAPI/Postman, UML diagrams, video training.
 - Netradyne — Technical Writer (Apr 2019–Jul 2020): guides, installation manuals, FAQs, release notes for a driving-monitoring device.
 - Alternative Minds — Technical Writer (May 2017–Apr 2019): manuals, online help, release notes.
