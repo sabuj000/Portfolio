@@ -1,5 +1,5 @@
 # Sabuj Bandopadhyay
-### Documentation Problem-Solver & Builder — Docs-as-Code · AI-Powered Documentation · Developer Experience
+### Builder · Docs-as-Code · AI-Powered Documentation · Developer Experience
 
 **Open to evolving roles in AI, docs and developer experience · Available immediately**
 
@@ -67,14 +67,14 @@ with me. A selection is below, and the full text of each is on the
 [Recommendations page](https://sabuj000.github.io/Portfolio/recommendations.html) (also on my
 [LinkedIn profile](https://in.linkedin.com/in/sabujbandopadhyay)).
 
+> "Sabuj is an outstanding individual contributor and people leader who consistently delivers exceptional results."
+> — **Debra Elias** (Apr 2024, managed me directly)
+
 > "Sabuj set up the in-app guides that walked customers through what had changed and what they needed to do next. He sat with my team early to understand the migration in detail, so the guides were ready on the day of the rollout and not a week later."
 > — **Naveen P**, Senior Engineering Manager, Chargebee (Dec 2026)
 
 > "If you are building, growing, or starting a technical writing team, Sabuj can be an important part of that team."
 > — **Girish Mehta**, Director, Global Content Strategy (May 2022, managed me directly)
-
-> "Sabuj is an outstanding individual contributor and people leader who consistently delivers exceptional results."
-> — **Debra Elias** (Apr 2024, managed me directly)
 
 ---
 
@@ -142,7 +142,7 @@ The full spectrum of documentation my team and I shipped — each linked to the 
   retrieval-readiness). Rule-based, runs in the browser.
 - **llms.txt Generator:** [try it](https://sabuj000.github.io/Portfolio/docs-toolkit/llms-generator.html) —
   build a spec-compliant llms.txt from a page list or sitemap so AI tools index the right docs. Runs in the browser.
-- **Arena API demo (docs-as-code):** [try the API](https://sabuj000.github.io/Portfolio/arena-api.html) —
+- **Personal project, Arena API demo (docs-as-code):** [try the API](https://sabuj000.github.io/Portfolio/arena-api.html) —
   a fictional gaming API with an OpenAPI spec as the source of truth, an MDX
   [docs site](https://arena-docs.vercel.app) ([repo](https://github.com/sabuj000/arena-docs)), a generated TypeScript SDK,
   and five [playable games](https://arena-game-sooty.vercel.app) ([repo](https://github.com/sabuj000/arena-game)).
