@@ -132,7 +132,7 @@ API documentation, and knowledge management; 3+ years leading documentation.
 
 **Achievements (problem → build → ROI):**
 - Built autonomous AI agents that analyze new & existing support tickets in bulk to proactively fix doc gaps → lower ticket volume and front-line support cost.
-- Built a documentation CLI (OpenAPI generation, scaffolding, sync, validation, preview) → 79% of API doc PRs authored by non-docs engineers; contributor base nearly doubled; no added headcount.
+- Identified the docs bottleneck and drove, with developers (he did not code it), a documentation CLI (OpenAPI generation, scaffolding, sync, validation, preview) → 79% of API doc PRs authored by non-docs engineers; contributor base nearly doubled; no added headcount.
 - Built multiple AI skills that draft/update feature docs from any source (Notion, Google Docs, PDF, Jira) → publishing time cut >50%.
 - Runs a sustained pipeline of 30+ how-to & concept videos per month → faster onboarding and prospect evaluation.
 - Migrated 1,800+ knowledge-base articles → engagement +12%, page views 2× (58K+), copy-fix requests −45%, 95% style compliance.

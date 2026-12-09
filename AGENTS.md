@@ -23,14 +23,15 @@ people-leadership roles**. Most recent role: **Documentation Manager at Chargebe
 ## Key facts
 - Name: Sabuj Bandopadhyay
 - Title: Documentation Manager, Chargebee (Apr 2023–Dec 2026)
-- Location: Bengaluru, India
+- Location: Bengaluru, India. Open to remote, and to relocating to the EU, UK, Switzerland or New Zealand. Available immediately.
+- Team: led a team of 5 writers, including interviewing, hiring and onboarding
 - Email: sbtechwriter@gmail.com
 - LinkedIn: https://in.linkedin.com/in/sabujbandopadhyay
 - Portfolio: https://sabuj000.github.io/Portfolio/
 
 ## Achievements (problem → build → ROI)
 1. **Support cost** — Built autonomous AI agents that analyze new & existing support tickets in bulk to proactively fix doc gaps → lower ticket volume and front-line support cost; reactive → proactive.
-2. **Engineering velocity** — Built a docs CLI (OpenAPI generation, scaffolding, sync, validation, preview) → 79% of API doc PRs now authored by non-docs engineers; contributor base nearly doubled; no added headcount.
+2. **Engineering velocity** — Identified the bottleneck and drove a docs CLI built with developers (OpenAPI generation, scaffolding, sync, validation, preview) → 79% of API doc PRs now authored by non-docs engineers; contributor base nearly doubled; no added headcount.
 3. **Team throughput** — Built multiple AI skills that draft/update feature docs from any source (Notion, Google Docs, PDF, Jira) → publishing time cut >50%.
 4. **Adoption** — Runs a sustained pipeline of 30+ how-to & concept videos per month → faster onboarding and prospect evaluation.
 5. **Self-serve** — Migrated 1,800+ knowledge-base articles → engagement +12%, page views 2× (58K+), copy-fix requests −45%, 95% style compliance.

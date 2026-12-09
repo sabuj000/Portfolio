@@ -5,21 +5,24 @@
 > product documentation like a product — pairing docs-as-code, AI, and automation to lower support
 > cost, speed up engineering, and grow product adoption. He is a hands-on leader (a "player-coach")
 > who personally owns features as the writer while also leading a team, makes decisions from data,
-> and is open to both lead individual-contributor and people-leadership roles. Most recent role:
+> and is open to evolving roles in AI, docs and developer experience, as a lead individual contributor
+> or people leader. Based in Bengaluru and available immediately. Most recent role:
 > Documentation Manager at Chargebee (Apr 2023–Dec 2026).
 
 ## About
 - Name: Sabuj Bandopadhyay
-- Headline: Documentation Problem-Solver — docs-as-code, AI-powered documentation, developer experience
+- Headline: docs-as-code, AI-powered documentation, developer experience
 - Identity: builder and problem-solver; hands-on leader; data-driven; flexible across lead-IC and leadership roles
-- Location: Bengaluru, India
+- Location: Bengaluru, India. Open to remote, and to relocating to the EU, UK, Switzerland or New Zealand
+- Availability: immediate
+- Team: led a team of 5 writers, including interviewing, hiring and onboarding
 - LinkedIn: https://in.linkedin.com/in/sabujbandopadhyay
 - Email: sbtechwriter@gmail.com
 - Portfolio site: https://sabuj000.github.io/Portfolio/
 
 ## Key achievements (problem → what was built → ROI)
 - Built autonomous AI agents that analyze new & existing support tickets in bulk to proactively fix documentation gaps — lowering ticket volume and front-line support cost.
-- Built a documentation CLI (OpenAPI generation, scaffolding, sync, validation, preview) so engineers contribute docs — 79% of API doc PRs now come from non-docs engineers, with the contributor base nearly doubled and no added headcount.
+- Spotted the docs bottleneck and drove a documentation CLI built with developers (OpenAPI generation, scaffolding, sync, validation, preview) so engineers contribute docs — 79% of API doc PRs now come from non-docs engineers, with the contributor base nearly doubled and no added headcount.
 - Built multiple AI skills that draft and update feature docs from any source (Notion, Google Docs, PDF, Jira) — cutting publishing time by more than 50%.
 - Runs a sustained pipeline publishing 30+ how-to and concept videos every month — speeding feature onboarding and prospect evaluation.
 - Migrated 1,800+ knowledge-base articles into docs — engagement +12%, page views more than doubled (58K+), copy-fix requests down 45%, 95% style compliance.
