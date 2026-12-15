@@ -168,6 +168,15 @@
       <p class="kv"><b>What it shows:</b> a working pipeline you can try, not a claim. It has no employer content and no hosted service, and it has no usage metrics.</p>
       <p class="kv"><a href="arena-api.html">Send a request in your browser →</a> · <a href="https://arena-docs.vercel.app" target="_blank" rel="noopener">Docs site</a> · <a href="https://github.com/sabuj000/arena-docs" target="_blank" rel="noopener">arena-docs</a> · <a href="https://github.com/sabuj000/arena-game" target="_blank" rel="noopener">arena-game</a> · <a href="https://github.com/sabuj000/arena-game/tree/main/cli" target="_blank" rel="noopener">Docs CLI</a></p>
     </div>
+    <div class="detail-block reveal" id="docs-assistant">
+      <span class="tag">Open source demo · AI</span>
+      <h3>Ask the docs: an AI assistant that cites its sources</h3>
+      <p class="kv"><b>Problem:</b> readers ask full questions, but docs search matches keywords. A general AI chatbot answers in full, but it can make things up.</p>
+      <p class="kv"><b>What I built:</b> an assistant inside the Arena docs. Readers ask about a page, a section or text they highlight. It answers only from the docs and links to the sections it used. If the docs do not cover a question, it says so. It uses retrieval-augmented generation (RAG) with keyword search, so it needs no vector database, and it runs on a free plan.</p>
+      <p class="kv"><b>What it found:</b> testing it exposed a gap in my own docs. They did not say which error the API returns when a request goes over a limit, and neither did the spec. I fixed the spec, the docs and the sandbox, and added a CI check for it.</p>
+      <p class="kv"><b>How it was made:</b> I wrote the brief, set the requirements and built it with Claude. It is a demo, so it has no usage metrics.</p>
+      <p class="kv"><a href="https://arena-docs.vercel.app/docs/api/purchases" target="_blank" rel="noopener">Try it: click “Ask about this page” →</a> · <a href="https://github.com/sabuj000/arena-docs/blob/main/docs/docs-assistant.md" target="_blank" rel="noopener">How it works and how to build it</a> · <a href="https://github.com/sabuj000/arena-docs/pull/25" target="_blank" rel="noopener">The docs gap it exposed</a></p>
+    </div>
     <div class="detail-block reveal" id="toolkit">
       <span class="tag">Open source</span>
       <h3>Docs-as-Code Documentation Toolkit</h3>
