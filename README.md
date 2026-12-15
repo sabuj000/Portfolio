@@ -149,6 +149,11 @@ The full spectrum of documentation my team and I shipped — each linked to the 
   A sandbox that implements all 28 operations runs in the browser and is contract-tested against the spec, and nightly
   checks catch the spec, SDK and console falling out of sync. A small TypeScript [docs CLI](https://github.com/sabuj000/arena-game/tree/main/cli) generates reference pages from the spec,
   scaffolds new pages, validates the docs and previews the site. No hosted service, no employer content, no usage metrics.
+- **Personal project, Ask the docs (AI assistant):** [try it](https://arena-docs.vercel.app/docs/api/purchases) (click "Ask about this page"):
+  an assistant inside the Arena docs that answers only from the docs, links to the sections it used, and says when the docs
+  do not cover a question. It uses retrieval-augmented generation (RAG) with keyword search, no vector database, and runs on
+  a free plan. Testing it exposed a gap in the docs, which I [fixed in the spec, docs and sandbox](https://github.com/sabuj000/arena-docs/pull/25) with a CI check.
+  I wrote the brief, set the requirements and built it with Claude. [How it works and how to build it](https://github.com/sabuj000/arena-docs/blob/main/docs/docs-assistant.md). No usage metrics.
 
 ---
 
