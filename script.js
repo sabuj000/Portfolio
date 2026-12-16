@@ -88,7 +88,7 @@ const SEARCH_INDEX=[
    k:"recommendations testimonials references endorsements what people say colleagues managers feedback praise reviews worked with naveen harish girish debra john machan gopi raunak shantanu umer ankur sai devashish sayantan aantan"},
   {t:"Career & experience", p:"experience.html", s:"From technical writer to documentation leader across Chargebee, Capillary, Netradyne and more.",
    k:"experience career history timeline jobs roles chargebee capillary netradyne alternative minds freebalance work background years progression"},
-  {t:"Education", p:"experience.html", s:"MCA and BCA in Information Technology, West Bengal University of Technology.",
+  {t:"Education", p:"experience.html", s:"Master and Bachelor of Computer Applications (MCA and BCA), West Bengal University of Technology.",
    k:"education degree mca bca university qualification study computer applications information technology"},
   {t:"Tools & stack", p:"skills.html", s:"Docs-as-code, AI & automation, analytics, visual/process tools, and code.",
    k:"skills tools stack technologies openapi postman html css javascript typescript json xml mermaid figma camtasia snagit"},

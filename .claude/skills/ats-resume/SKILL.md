@@ -104,8 +104,8 @@ QA Tester | FreeBalance | Sep 2014 – Apr 2017
 (Condense or drop older roles to fit 1–2 pages and the JD's relevance.)
 
 EDUCATION
-Master of Computer Applications (MCA), Information Technology — West Bengal University of Technology, Kolkata (2012)
-Bachelor of Computer Application (BCA), Information Technology — West Bengal University of Technology, Kolkata (2009)
+Master of Computer Applications (MCA) — West Bengal University of Technology, Kolkata (2012)
+Bachelor of Computer Applications (BCA) — West Bengal University of Technology, Kolkata (2009)
 
 SELECTED WORK (optional, if JD values portfolio)
 - Live documentation artifacts and video walkthroughs: sabuj000.github.io/Portfolio/work.html
@@ -157,4 +157,4 @@ code (HTML, CSS, JavaScript ES6+, TypeScript working knowledge, JSON, XML).
 - Alternative Minds — Technical Writer (May 2017–Apr 2019): manuals, online help, release notes.
 - FreeBalance — QA Tester (Sep 2014–Apr 2017): docs and testing for government financial portals.
 
-**Education:** MCA, Information Technology (2009–2012) and BCA, Information Technology (2006–2009), West Bengal University of Technology, Kolkata.
+**Education:** Master of Computer Applications (MCA) (2009–2012) and Bachelor of Computer Applications (BCA) (2006–2009), West Bengal University of Technology, Kolkata.

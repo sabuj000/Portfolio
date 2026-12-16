@@ -96,9 +96,9 @@ with me. A selection is below, and the full text of each is on the
 
 ## 🎓 Education
 
-- **Master of Computer Applications (MCA), Information Technology** — West Bengal University of
+- **Master of Computer Applications (MCA)** — West Bengal University of
   Technology, Kolkata (2009–2012)
-- **Bachelor of Computer Application (BCA), Information Technology** — West Bengal University of
+- **Bachelor of Computer Applications (BCA)** — West Bengal University of
   Technology, Kolkata (2006–2009)
 
 ---
