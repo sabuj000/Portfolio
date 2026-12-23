@@ -139,6 +139,15 @@
       <p class="proof"><b>Proof</b> <a href="docs-toolkit/aeo-check.html">Try the AI-readiness (AEO) checker →</a></p>
     </div>
 
+    <div class="detail-block reveal">
+      <span class="tag">AI answer quality</span>
+      <h3 id="ai-precision">An AI assistant that answers more accurately</h3>
+      <p class="kv prob"><b>Problem</b> No tool measures AI citations, so nobody could see whether the in-product AI assistant, or outside AI tools, answered customer questions correctly from the docs.</p>
+      <p class="kv built"><b>Built</b> A measurement loop on the assistant’s query and answer logs (SQL in Apache Superset), AI bot traffic in Splunk and assistant events in Pendo, with every wrong or missing answer triaged into a metadata fix or a new doc. For AEO/GEO: Markdown copies of every public page, llms.txt, richer metadata and deeper end-to-end content, checked by running the same test queries in external LLMs.</p>
+      <p class="kv roi"><b>ROI</b> <span>Answer precision up from 70% to 90%</span>; the same docs feed Chargebee’s Knowledge Base MCP server, so the gains also reach developers in Claude, Cursor and ChatGPT.</p>
+      <p class="proof"><b>Proof</b> <a href="approach.html#ai-visibility">See the AI-visibility loop →</a></p>
+    </div>
+
     <div class="prose reveal" style="margin-top:30px">
       <h3>How the AI documentation loop works</h3>
       <p>The thread connecting much of this is a shift from <strong>reactive</strong> to <strong>proactive</strong>
