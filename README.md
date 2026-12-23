@@ -44,6 +44,7 @@ Each initiative below is framed as **problem → what I did → ROI**.
 | Manual release notes (~8 hrs) + recurring broken links | Release-notes automation with API docs as single source of truth | **~8 hrs → ~15 min**; broken-link gap permanently closed | [Release notes](https://release-notes.chargebee.com/) |
 | Review bottleneck slowed launches | PM-as-first-drafter publishing model | **Documentation SLA ~50% lower** | [Samples](https://sabuj000.github.io/Portfolio/work.html#authored) |
 | Docs drifted from the product and leaned on SME memory | Source code from all GitHub repos connected to validate docs against code, plus a Slack screenshot → fact-check → PR bot | **Higher factual accuracy, less SME dependence, and better AEO/SEO** discoverability | [AEO checker](https://sabuj000.github.io/Portfolio/docs-toolkit/aeo-check.html) |
+| No tool measures whether AI answers are right | Measurement loop on AI assistant logs (Superset), AI bot traffic (Splunk) and Pendo, plus AEO levers (Markdown pages, llms.txt, metadata) | **AI assistant answer precision 70% → 90%**; same docs feed the Knowledge Base MCP server | [AI-visibility loop](https://sabuj000.github.io/Portfolio/approach.html#ai-visibility) |
 
 Documentation footprint grew ~2× to ~4,800 files (from ~2,400).
 
@@ -55,6 +56,9 @@ Documentation footprint grew ~2× to ~4,800 files (from ~2,400).
   cross-functional partnership. [Detail](https://sabuj000.github.io/Portfolio/approach.html)
 - **How I lead:** a player-coach who writes, delegates ownership, coaches people and decides from data.
   [Detail](https://sabuj000.github.io/Portfolio/leadership.html)
+- **Product work:** four products I owned end to end on Chargebee's docs platform (a docs CLI, the "Try me out"
+  CTA, a Pendo adoption program and AI assistant measurement), told as problem, users, build, result and next step.
+  [Detail](https://sabuj000.github.io/Portfolio/product.html)
 - **Where docs is heading:** AI-ready content, AEO, and agents that close doc gaps before they become
   support tickets. [Detail](https://sabuj000.github.io/Portfolio/vision.html)
 
@@ -82,8 +86,7 @@ with me. A selection is below, and the full text of each is on the
 
 | Role | Company | Dates |
 |---|---|---|
-| Documentation Manager | Chargebee | Apr 2023 – Dec 2026 |
-| Senior Technical Writer | Chargebee | Jan 2022 – Apr 2023 |
+| Product Owner, Docs Platform (official titles: Manager, Product Documentation, Apr 2023 – Dec 2026; Senior Technical Writer and team lead, Jan 2022 – Apr 2023) | Chargebee | Jan 2022 – Dec 2026 |
 | Technical Writer | Chargebee | Aug 2021 – Dec 2021 |
 | Technical Writer | Capillary Technologies | Aug 2020 – Aug 2021 |
 | Technical Writer | Netradyne | Apr 2019 – Jul 2020 |

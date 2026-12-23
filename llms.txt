@@ -7,7 +7,7 @@
 > who personally owns features as the writer while also leading a team, makes decisions from data,
 > and is open to evolving roles in AI, docs and developer experience, as a lead individual contributor
 > or people leader. Based in Bengaluru and available immediately. Most recent role:
-> Documentation Manager at Chargebee (Apr 2023–Dec 2026).
+> Product Owner, Docs Platform at Chargebee (Jan 2022–Dec 2026); official title Manager, Product Documentation (Apr 2023–Dec 2026).
 
 ## About
 - Name: Sabuj Bandopadhyay
@@ -29,12 +29,14 @@
 - Automated release notes and changelogs — cut effort from ~8 hours to ~15 minutes and made API docs the single source of truth.
 - Established a PM-as-first-drafter publishing model — documentation SLA reduced by ~50%.
 - Grounded documentation in source code across all GitHub repos (not just SME input) to keep user docs, KB, and use-case content factually correct, and built a Slack screenshot → fact-check → PR automation — improving accuracy, reducing SME dependence, and strengthening AEO/SEO discoverability.
+- Raised the AI assistant’s answer precision from 70% to 90% with a measurement loop (SQL on assistant logs in Apache Superset, AI bot traffic in Splunk, Pendo) and AEO/GEO work (Markdown copies of every public page, llms.txt, richer metadata, deeper content). The same docs feed Chargebee’s Knowledge Base MCP server; external LLM spot checks showed similar gains (no separate AEO metric exists).
 
 ## Detailed pages
 - [Impact](https://sabuj000.github.io/Portfolio/impact.html): outcomes as problem → build → ROI, and the AI documentation loop — each outcome links to the supporting artifact on the Work page as proof.
 - [Work &amp; Artifacts](https://sabuj000.github.io/Portfolio/work.html): real published documentation he and his team shipped at Chargebee, plus video walkthroughs.
 - [How I work](https://sabuj000.github.io/Portfolio/approach.html): docs-as-code, strategy & governance, continuous audits, source-grounded accuracy & AEO, AI-visibility loop (measure, diagnose, fix, review, verify), data, revenue, video, contribution, cross-functional collaboration, developer-experience perspective.
 - [Vision](https://sabuj000.github.io/Portfolio/vision.html): docs as the backbone of AI; signal-driven proactive docs; docs that prove their ROI.
+- [Product Work](https://sabuj000.github.io/Portfolio/product.html): four products he owned end to end on Chargebee's docs platform, as product case studies (problem, users, what he built, result, next step): the docs CLI, the "Try me out" docs-to-product CTA, the Pendo adoption program, and measuring and improving the AI assistant's answers. Next steps marked "proposed, not built" are not shipped.
 - [Leadership](https://sabuj000.github.io/Portfolio/leadership.html): hands-on leadership, data-driven decisions, coaching, growth paths, advocacy, fixing problems at the root.
 - [Recommendations](https://sabuj000.github.io/Portfolio/recommendations.html): 14 recommendations from managers, engineering leaders, product managers, a UX designer and teammates (Chargebee and earlier employers), reproduced as written on LinkedIn.
 - [Experience](https://sabuj000.github.io/Portfolio/experience.html): full career timeline, education, and featured public work.
@@ -71,7 +73,7 @@
 - Code & markup: HTML, CSS, JavaScript (ES6+), TypeScript (working), JSON, XML.
 
 ## Experience
-- Chargebee — Documentation Manager (Apr 2023–Dec 2026); Senior Technical Writer (Jan 2022–Apr 2023); Technical Writer (Aug 2021–Dec 2021).
+- Chargebee — Product Owner, Docs Platform (Jan 2022–Dec 2026). Official titles: Manager, Product Documentation (Apr 2023–Dec 2026); Senior Technical Writer and team lead (Jan 2022–Apr 2023); Technical Writer (Aug 2021–Dec 2021).
 - Capillary Technologies — Technical Writer (Aug 2020–Aug 2021).
 - Netradyne — Technical Writer (Apr 2019–Jul 2020).
 - Alternative Minds — Technical Writer (May 2017–Apr 2019).

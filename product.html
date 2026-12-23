@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product Work — Sabuj Bandopadhyay</title>
+<meta name="description" content="Product work: four products Sabuj owned end to end on Chargebee's docs platform, written as product case studies: problem, users, what he built, result and next step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=Instrument+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<!-- For AI/LLM crawlers: a structured profile is available at llms.txt and AGENTS.md -->
+<link rel="alternate" type="text/markdown" href="llms.txt" title="llms.txt — profile for LLMs">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sabuj000.github.io/Portfolio/"}, {"@type": "ListItem", "position": 2, "name": "Product Work", "item": "https://sabuj000.github.io/Portfolio/product.html"}]}
+</script>
+</head>
+<body>
+
+<div id="progress"></div>
+<nav>
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html">Sabuj<span>.</span></a>
+    <div class="nav-right">
+      <div class="nav-links" id="navLinks">
+        <a href="impact.html">Impact</a>
+        <div class="nav-item has-drop">
+          <button type="button" class="nav-parent" aria-expanded="false" aria-haspopup="true">How I Work <span class="caret" aria-hidden="true">▾</span></button>
+          <div class="dropdown">
+            <a href="approach.html">What I Do</a>
+            <a href="skills.html">Skills</a>
+            <a href="work.html">Work &amp; Artifacts</a>
+            <a href="docs-toolkit/">Docs Toolkit <span class="nav-note">· open source</span></a>
+            <a href="arena-api.html">Try the Arena API <span class="nav-note">· demo</span></a>
+          </div>
+        </div>
+        <div class="nav-item has-drop">
+          <button type="button" class="nav-parent" aria-expanded="false" aria-haspopup="true">About Me <span class="caret" aria-hidden="true">▾</span></button>
+          <div class="dropdown">
+            <a href="vision.html">Vision</a>
+            <a href="leadership.html">Leadership</a>
+            <a href="recommendations.html">Recommendations</a>
+            <a href="experience.html">Journey</a>
+          </div>
+        </div>
+        <a href="fit.html">Fit Check</a>
+        <a class="cta btn primary" href="index.html#contact" style="padding:8px 14px">Get in touch</a>
+      </div>
+      <button class="toggle" id="themeBtn" aria-label="Toggle theme">🌙</button>
+      <button class="toggle hamburger" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</nav>
+
+<header class="detail-hero">
+  <div class="hero-glow"></div>
+  <div class="wrap hero-inner">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">›</span><span class="here" aria-current="page">Product Work</span></nav>
+    <div class="kicker">Product Work</div>
+    <h1 class="serif">I ran Chargebee’s docs platform as a product</h1>
+    <p class="lead">At Chargebee I set the docs platform’s quarterly roadmap, wrote the one-pagers and specs, and ran
+      sprints with engineering. Here are four things I owned end to end, told the way a product manager would: the
+      problem, who it was for, what I built, what changed, and what I would do next.</p>
+  </div>
+</header>
+
+<section class="detail-section">
+  <div class="wrap" style="max-width:900px">
+
+    <div class="detail-block reveal">
+      <span class="tag">Developer contribution</span>
+      <h3 id="docs-cli">A docs CLI that lets engineers ship their own API docs</h3>
+      <p class="kv prob"><b>Problem</b> The docs team could not keep pace with engineering. Every API change waited on a writer, so docs became a bottleneck on releases.</p>
+      <p class="kv"><b>Users</b> Engineers changing Chargebee’s APIs, and the writers who review their work.</p>
+      <p class="kv built"><b>Built</b> I identified the bottleneck, defined the problem and drove a docs CLI with developers: OpenAPI spec generation, content scaffolding, sync, validation and local preview in one tool. Docs skills for PR automation took drafts the rest of the way.</p>
+      <p class="kv roi"><b>Result</b> <span>79% of API doc PRs now authored by non-docs engineers</span>, and the contributor base nearly doubled, with no added headcount.</p>
+      <p class="kv"><b>Next</b> Add checks that catch the spec, SDK and examples drifting apart, as I built in my <a href="arena-api.html">Arena demo</a>, so engineers see mismatches before review.</p>
+      <p class="proof"><b>Proof</b> <a href="impact.html#self-serve-tooling">See this on the Impact page →</a></p>
+    </div>
+
+    <div class="detail-block reveal">
+      <span class="tag">Adoption</span>
+      <h3 id="try-me-out">“Try me out”: from reading about a feature to using it</h3>
+      <p class="kv prob"><b>Problem</b> The docs explained features, but readers then had to find each feature in the product on their own. The step from reading to doing was left to chance.</p>
+      <p class="kv"><b>Users</b> Customers and prospects reading Chargebee’s docs.</p>
+      <p class="kv built"><b>Built</b> I designed and built the “Try me out” button myself, end to end: a reusable docs component that takes signed-in readers from a feature’s docs page straight to that feature in the Chargebee app. See it on the <a href="https://www.chargebee.com/docs/billing/2.0/ai-in-chargebee/catalog-setup-assistant" target="_blank" rel="noopener">Catalog Setup Assistant</a> page (“Try Catalog Setup Assistant”; it opens the feature when you are signed in).</p>
+      <p class="kv roi"><b>Result</b> <span>Docs pages became a starting point for using the product</span>, linking documentation directly to feature adoption.</p>
+      <p class="kv"><b>Next</b> Track the click-through from each button to feature use in Pendo, and add the button first to pages with high traffic and low feature adoption.</p>
+    </div>
+
+    <div class="detail-block reveal">
+      <span class="tag">Product analytics</span>
+      <h3 id="pendo">A Pendo adoption program across the app and API</h3>
+      <p class="kv prob"><b>Problem</b> Product teams needed to know which features customers actually adopted, and customers needed guidance through big changes such as product migrations.</p>
+      <p class="kv"><b>Users</b> Product managers and the research team inside Chargebee, and customers in the app.</p>
+      <p class="kv built"><b>Built</b> I set up Pendo with engineering (the script and CSP rules for new UIs), then feature tagging, pages and custom events across every product area, and an adoption dashboard. I ran segment-based campaigns with walkthroughs and custom guides built in HTML, CSS and JavaScript, and scheduled data exports to big-data tools. I did the same end to end for FullStory, and worked with the research team on feature performance and customer pain points.</p>
+      <p class="kv roi"><b>Result</b> <span>Teams across the company could read adoption by feature and segment</span>, and in-app guides for the catalog auto-migration were ready on rollout day (see <a href="recommendations.html">Naveen P’s recommendation</a>).</p>
+      <p class="kv"><b>Next</b> Tie each guide’s completion to feature adoption for its segment, so every campaign has a clear success measure.</p>
+    </div>
+
+    <div class="detail-block reveal">
+      <span class="tag">AI knowledge</span>
+      <h3 id="ai-assistant">Measuring and improving the AI assistant’s answers</h3>
+      <p class="kv prob"><b>Problem</b> There is no “GA4 for AI citations”. Nobody could see whether the in-product AI assistant, or outside AI tools, answered customer questions correctly from the docs.</p>
+      <p class="kv"><b>Users</b> Customers asking the in-product AI assistant, developers using the Knowledge Base MCP server, and people asking outside AI tools about Chargebee.</p>
+      <p class="kv built"><b>Built</b> A measurement loop. I analyzed the assistant’s query and answer logs from an in-house Backstage tool with SQL in Apache Superset, tracked AI search and fetch bot traffic in Splunk, and followed in-product assistant events in Pendo. Each wrong or missing answer became a ticket, triaged as a discoverability fix (metadata and structure) or a missing doc. The Wingman Slack bot ran the docs-agent skill I built to make the fixes, and the dashboard showed whether the numbers improved. For answers in outside AI tools (AEO/GEO), I added Markdown copies of every public page, llms.txt, richer metadata and deeper end-to-end content on top of an SEO base, and spot-checked the same test queries in external LLMs.</p>
+      <p class="kv roi"><b>Result</b> <span>Answer precision rose from 70% to 90%.</span> The same docs feed Chargebee’s <a href="https://www.chargebee.com/docs/billing/2.0/ai-in-chargebee/knowledge-base-agent" target="_blank" rel="noopener">Knowledge Base MCP server</a>, so the fixes also reach developers using Claude, Cursor and ChatGPT, and the external spot checks showed similar gains.</p>
+      <p class="kv"><b>Next</b> Proposed, not built: a trigger on each new support ticket that decides whether a doc needs to change or routes the retrieval issue to the AI team, and usage tracking for the customer-facing Knowledge Base MCP.</p>
+      <p class="proof"><b>Proof</b> <a href="approach.html#ai-visibility">See the full AI-visibility loop →</a></p>
+    </div>
+
+    <div class="page-nav">
+      <a class="back-link" href="index.html">← Back to overview</a>
+      <a class="more" href="impact.html" style="margin:0">Next: Impact</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© <span id="yr"></span> Sabuj Bandopadhyay · Builder in AI, docs and developer experience · <a href="llms.txt">For AI · llms.txt</a></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
