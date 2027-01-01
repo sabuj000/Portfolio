@@ -157,6 +157,12 @@ The full spectrum of documentation my team and I shipped — each linked to the 
   do not cover a question. It uses retrieval-augmented generation (RAG) with keyword search, no vector database, and runs on
   a free plan. Testing it exposed a gap in the docs, which I [fixed in the spec, docs and sandbox](https://github.com/sabuj000/arena-docs/pull/25) with a CI check.
   I wrote the brief, set the requirements and built it with Claude. [How it works and how to build it](https://github.com/sabuj000/arena-docs/blob/main/docs/docs-assistant.md). No usage metrics.
+- **Personal project, Kundli, explained (AI web app):** [draw a chart](https://kundli-explained.vercel.app):
+  a Vedic birth chart app where every line of the reading shows its reason. Code calculates the chart, written rules give the
+  reading, and AI only answers follow-up questions. Answers that do not cite the chart or the rules are hidden, and questions about
+  health, money and death are declined. Planet positions match Swiss Ephemeris to within 0.01° on 200 random charts, and the live AI is
+  checked with 13 set questions. Reading its answers exposed a claim that was not in the rules, which I fixed. I brought the idea, chose the design and
+  built it with Claude, which wrote the code and drafted the readings. Not reviewed by an astrologer. No usage metrics. [Code](https://github.com/sabuj000/kundli-explained) · [Case study](https://sabuj000.github.io/Portfolio/work.html#kundli).
 
 ---
 
