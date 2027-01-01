@@ -97,7 +97,7 @@ const SEARCH_INDEX=[
   {t:"AI docs assistant that cites its sources", p:"work.html#docs-assistant", s:"Open source demo: answers questions only from the docs, links to its sources, and says when the docs have no answer.",
    k:"ai assistant chatbot rag retrieval augmented generation llm ask the docs question answer citations sources arena demo groq grounded hallucination open source"},
   {t:"Kundli, explained: an AI app that shows its reasons", p:"work.html#kundli", s:"Open source demo: a Vedic birth chart app where every line has a reason and AI answers must cite their source.",
-   k:"kundli astrology vedic jyotish birth chart horoscope ai app grounded citations sources guardrails safety evaluation testing prompt groq nextjs vercel consumer product project personal open source"},
+   k:"kundli astrology vedic jyotish birth chart horoscope ai app grounded citations sources guardrails safety evaluation testing prompt groq nextjs vercel consumer product project personal open source multilingual languages hindi bengali marathi translation localization pdf"},
   {t:"Bannerwake: a browser strategy game run like a product", p:"work.html#realm-rts", s:"Personal project: an original open-source real-time strategy game with 10 levels, 12 milestones each designed, planned, tested and reviewed, and save codes across devices. Built with Claude.", k:"bannerwake realm rts game strategy open source product milestones design review tests save codes privacy claude"},
   {t:"Arena: docs-as-code, end to end", p:"work.html#arena", s:"A fictional API with a spec-checked docs site, a generated SDK, a browser sandbox and a docs CLI.",
    k:"arena demo api openapi spec sdk typescript sandbox docs cli ci checks drift contract tests open source project personal"},
