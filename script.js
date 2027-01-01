@@ -96,6 +96,8 @@ const SEARCH_INDEX=[
    k:"ai ready llm friendly content structure retrieval search copilots in product assistants mcp agents"},
   {t:"AI docs assistant that cites its sources", p:"work.html#docs-assistant", s:"Open source demo: answers questions only from the docs, links to its sources, and says when the docs have no answer.",
    k:"ai assistant chatbot rag retrieval augmented generation llm ask the docs question answer citations sources arena demo groq grounded hallucination open source"},
+  {t:"Kundli, explained: an AI app that shows its reasons", p:"work.html#kundli", s:"Personal project: a Vedic birth chart app where every line has a reason and AI answers must cite their source.",
+   k:"kundli astrology vedic jyotish birth chart horoscope ai app grounded citations sources guardrails safety evaluation testing prompt groq nextjs vercel consumer product project personal"},
   {t:"Arena: docs-as-code, end to end", p:"work.html#arena", s:"A fictional API with a spec-checked docs site, a generated SDK, a browser sandbox and a docs CLI.",
    k:"arena demo api openapi spec sdk typescript sandbox docs cli ci checks drift contract tests open source project personal"},
   {t:"Who is Sabuj — values & what I look for", p:"index.html#top", s:"A problem-solver and builder, flexible across lead-IC and leadership roles, drawn to hard problems and learning.",
