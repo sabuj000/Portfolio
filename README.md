@@ -163,6 +163,12 @@ The full spectrum of documentation my team and I shipped — each linked to the 
   health, money and death are declined. Planet positions match Swiss Ephemeris to within 0.01° on 200 random charts, and the live AI is
   checked with 13 set questions. Reading its answers exposed a claim that was not in the rules, which I fixed. I brought the idea, chose the design and
   built it with Claude, which wrote the code and drafted the readings. Not reviewed by an astrologer. No usage metrics. [Code](https://github.com/sabuj000/kundli-explained) · [Case study](https://sabuj000.github.io/Portfolio/work.html#kundli).
+- **Personal project, Realm RTS (browser game run like a product):** [play it](https://sabuj000.github.io/realm-rts/):
+  an original, open-source real-time strategy game with 10 levels on Beginner, Medium or Hard. All art is made in the project's
+  own code, and originality and legal checks came first (code MIT, art CC BY 4.0). It shipped in 12 milestones, each with a written
+  design, a plan, tests written first, browser checks and an independent review. Save codes carry a player's game between devices
+  with no accounts, explained in a plain-language privacy section. Version 1.0.0 is released with 712 automated tests. I set the
+  goals, chose the designs and approved each milestone; Claude wrote the code. No usage metrics. [Code](https://github.com/sabuj000/realm-rts) · [Case study](https://sabuj000.github.io/Portfolio/work.html#realm-rts).
 
 ---
 
