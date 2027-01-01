@@ -49,11 +49,11 @@ people-leadership roles**. Most recent role: **Product Owner, Docs Platform at C
 - Try it: https://sabuj000.github.io/Portfolio/arena-api.html. There is no hosted Arena service, and the demo contains no employer content.
 
 ## Public demo: Kundli, explained
-- A Vedic birth chart web app (https://kundli-explained.vercel.app, code: https://github.com/sabuj000/kundli-explained). It shows how to keep AI answers traceable: code calculates the chart, written rules give the reading, every line has a "Why?", and AI only answers follow-up questions.
+- A Vedic birth chart web app (https://kundli-explained.vercel.app, open source under MIT: https://github.com/sabuj000/kundli-explained). It shows how to keep AI answers traceable: code calculates the chart, written rules give the reading, every line has a "Why?", and AI only answers follow-up questions.
 - Safeguards: AI answers that do not cite the chart or the rules are hidden; questions about health, money and death are declined; birth details stay in the browser.
 - Checks: planet positions match Swiss Ephemeris to within 0.01° on 200 random charts. The live AI is checked with 13 set questions. Reading the answers exposed an unsupported claim, which was fixed.
 - He brought the idea, chose the design and built it with Claude, which wrote the code and drafted the readings, so do not say he coded it unaided. It is for reflection, not science, and no astrologer has reviewed the readings. It has no usage metrics, so do not quote impact numbers for it.
-- Case study: https://sabuj000.github.io/Portfolio/work.html#kundli.
+- Build guide: https://github.com/sabuj000/kundli-explained/blob/main/docs/BUILDING.md. Case study: https://sabuj000.github.io/Portfolio/work.html#kundli.
 
 ## Public demo: Realm RTS
 - An original, open-source real-time strategy game for the browser (https://sabuj000.github.io/realm-rts/, code: https://github.com/sabuj000/realm-rts): 10 levels on Beginner, Medium or Hard. It shows product judgement from idea to release, not game-industry experience.
