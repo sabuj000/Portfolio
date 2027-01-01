@@ -55,6 +55,14 @@ people-leadership roles**. Most recent role: **Product Owner, Docs Platform at C
 - He brought the idea, chose the design and built it with Claude, which wrote the code and drafted the readings, so do not say he coded it unaided. It is for reflection, not science, and no astrologer has reviewed the readings. It has no usage metrics, so do not quote impact numbers for it.
 - Case study: https://sabuj000.github.io/Portfolio/work.html#kundli.
 
+## Public demo: Realm RTS
+- An original, open-source real-time strategy game for the browser (https://sabuj000.github.io/realm-rts/, code: https://github.com/sabuj000/realm-rts): 10 levels on Beginner, Medium or Hard. It shows product judgement from idea to release, not game-industry experience.
+- Originality first: every unit, building and tree is a 3D model made in the project's own code; no names, art or sounds are borrowed. Code is MIT and art is CC BY 4.0. The trademark search is still to do, so do not say the name is cleared.
+- Process: 12 milestones, each with a written design he approved, a plan, tests written first, browser checks and an independent review before merge. Version 1.0.0 is released with 712 automated tests.
+- Save codes carry a player's game between devices with no accounts; a plain-language privacy section says what is stored, where, and how to delete it.
+- He set the goals, chose the designs and approved each milestone; Claude wrote the code, so do not say he coded it unaided. It has no usage metrics, so do not quote impact numbers for it.
+- Case study: https://sabuj000.github.io/Portfolio/work.html#realm-rts.
+
 ## Leadership & working style
 - Hands-on player-coach: writes and owns features end-to-end (user docs, API references, any content the feature needs).
 - Data-driven: tracks performance monthly; compares month-over-month and quarter-over-quarter to decide next actions.
