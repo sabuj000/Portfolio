@@ -160,9 +160,9 @@ The full spectrum of documentation my team and I shipped — each linked to the 
 - **Personal project, Kundli, explained (open source AI web app):** [draw a chart](https://kundli-explained.vercel.app):
   a Vedic birth chart app where every line of the reading shows its reason. Code calculates the chart, written rules give the
   reading, and AI only answers follow-up questions. Answers that do not cite the chart or the rules are hidden, and questions about
-  health, money and death are declined. Planet positions match Swiss Ephemeris to within 0.01° on 200 random charts, and the live AI is
-  checked with 13 set questions. Reading its answers exposed a claim that was not in the rules, which I fixed. I brought the idea, chose the design and
-  built it with Claude, which wrote the code and drafted the readings. Not reviewed by an astrologer. No usage metrics. [Code (MIT)](https://github.com/sabuj000/kundli-explained) · [How it works and how to build it](https://github.com/sabuj000/kundli-explained/blob/main/docs/BUILDING.md) · [Case study](https://sabuj000.github.io/Portfolio/work.html#kundli).
+  health, money and death are declined. It works in English, Hindi, Bengali and Marathi, and the reading can be downloaded as a PDF. Planet positions match Swiss Ephemeris to within 0.01° on 200 random charts, and the live AI is
+  checked with 25 set questions across the four languages. Reading its answers exposed a claim that was not in the rules, which I fixed. I brought the idea, chose the design and
+  built it with Claude, which wrote the code, readings and translations. Not reviewed by an astrologer or, for the translations, a native speaker. No usage metrics. [Code (MIT)](https://github.com/sabuj000/kundli-explained) · [How it works and how to build it](https://github.com/sabuj000/kundli-explained/blob/main/docs/BUILDING.md) · [Case study](https://sabuj000.github.io/Portfolio/work.html#kundli).
 - **Personal project, Bannerwake (browser game run like a product):** [play it](https://sabuj000.github.io/realm-rts/):
   an original, open-source real-time strategy game with 10 levels on Beginner, Medium or Hard. All art is made in the project's
   own code, and originality and legal checks came first (code MIT, art CC BY 4.0). It shipped in 12 milestones, each with a written
